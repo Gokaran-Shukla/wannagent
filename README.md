@@ -110,3 +110,9 @@ run (Si, then a magnetic case):
 * A `run_wannierberri` tool: OHC/SHC straight after `collect`, so the agent can screen a list of materials.
 * Batch mode: one agent manages N materials, prioritising the queue and resubmitting failures.
 * Score the agent against `pipeline.py` on 20 materials (jobs used, wall time, pass rate).
+
+## Author
+
+**Gokaran Shukla** — computational condensed matter physicist
+
+[GitHub](https://github.com/Gokaran-Shukla) · [Website](https://gokaran-shukla.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ChR9ktYAAAAJ) · [ORCID](https://orcid.org/0000-0001-9332-3332)
