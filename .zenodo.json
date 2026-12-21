@@ -1,0 +1,19 @@
+{
+  "title": "wannagent",
+  "upload_type": "software",
+  "description": "An AI agent that runs the full VASP + Wannier90 workflow on a SLURM cluster, plus a rule-based pipeline that uses the same tools without an LLM.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332",
+    }
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/wannagent",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
